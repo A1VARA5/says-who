@@ -1,0 +1,1 @@
+The writing in `claims/` and the readme is under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "MANIFESTA, @MAN1FE5TA" with a link to this repo. Quotes belong to their authors. The code is MIT, see `LICENSE`.

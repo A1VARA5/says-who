@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this, credit MANIFESTA (@MAN1FE5TA) with a link."
+title: "says-who"
+authors:
+  - name: "MANIFESTA"
+    website: "https://x.com/MAN1FE5TA"
+repository-code: "https://github.com/A1VARA5/says-who"
+license: MIT
